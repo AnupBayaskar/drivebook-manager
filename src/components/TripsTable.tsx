@@ -38,7 +38,6 @@ export const TripsTable = ({ bookings }: TripsTableProps) => {
               <TableHead className="text-right">Rate</TableHead>
               <TableHead className="text-right">Advance</TableHead>
               <TableHead>Booked By</TableHead>
-              <TableHead>Type</TableHead>
             </TableRow>
           </TableHeader>
           <TableBody>
@@ -53,15 +52,6 @@ export const TripsTable = ({ bookings }: TripsTableProps) => {
                 <TableCell className="text-right">₹{booking.rate}/km</TableCell>
                 <TableCell className="text-right">₹{booking.advance}</TableCell>
                 <TableCell>{booking.bookedBy}</TableCell>
-                <TableCell>
-                  <span className={`inline-flex items-center rounded-full px-2 py-1 text-xs font-semibold ${
-                    booking.status === 'half-day' 
-                      ? 'bg-warning/20 text-warning-foreground'
-                      : 'bg-success/20 text-success-foreground'
-                  }`}>
-                    {booking.status === 'half-day' ? 'Half Day' : 'Full Day'}
-                  </span>
-                </TableCell>
               </TableRow>
             ))}
           </TableBody>

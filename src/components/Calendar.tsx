@@ -40,11 +40,9 @@ export const Calendar = ({ getDateStatus, onDateClick }: CalendarProps) => {
   const getStatusColor = (status: BookingStatus) => {
     switch (status) {
       case 'available':
-        return 'bg-success/20 hover:bg-success/30 text-success-foreground border-success/40';
-      case 'full-day':
-        return 'bg-warning/20 hover:bg-warning/30 text-warning-foreground border-warning/40';
-      case 'half-day':
-        return 'bg-gradient-to-br from-warning/20 to-success/20 hover:from-warning/30 hover:to-success/30 border-warning/40';
+        return 'bg-available/20 hover:bg-available/30 text-available-foreground border-available/40';
+      case 'booked':
+        return 'bg-booked/20 hover:bg-booked/30 text-booked-foreground border-booked/40';
       default:
         return 'bg-muted hover:bg-muted/80';
     }
@@ -99,16 +97,12 @@ export const Calendar = ({ getDateStatus, onDateClick }: CalendarProps) => {
 
       <div className="mt-6 flex flex-wrap gap-4 text-sm">
         <div className="flex items-center gap-2">
-          <div className="h-4 w-4 rounded border-2 border-success/40 bg-success/20" />
+          <div className="h-4 w-4 rounded border-2 border-available/40 bg-available/20" />
           <span>Available</span>
         </div>
         <div className="flex items-center gap-2">
-          <div className="h-4 w-4 rounded border-2 border-warning/40 bg-warning/20" />
-          <span>Full Day</span>
-        </div>
-        <div className="flex items-center gap-2">
-          <div className="h-4 w-4 rounded border-2 border-warning/40 bg-gradient-to-br from-warning/20 to-success/20" />
-          <span>Half Day</span>
+          <div className="h-4 w-4 rounded border-2 border-booked/40 bg-booked/20" />
+          <span>Booked</span>
         </div>
       </div>
     </div>

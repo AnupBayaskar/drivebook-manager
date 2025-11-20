@@ -39,13 +39,11 @@ All colors MUST be HSL.
     --radius: 0.75rem;
 
     /* Sport-themed colors */
-    --success: 142 100% 35%;
-    --success-foreground: 0 0% 100%;
+    --available: 120 100% 20%;
+    --available-foreground: 0 0% 100%;
     
-    --warning: 39 100% 50%;
-    --warning-foreground: 0 0% 10%;
-    
-    --half-day: 39 100% 50%;
+    --booked: 32 100% 50%;
+    --booked-foreground: 0 0% 100%;
   }
 
   .dark {
@@ -78,13 +76,11 @@ All colors MUST be HSL.
     --ring: 142 100% 50%;
 
     /* Neon accents for dark mode */
-    --success: 142 100% 50%;
-    --success-foreground: 0 0% 10%;
+    --available: 142 76% 36%;
+    --available-foreground: 0 0% 10%;
     
-    --warning: 36 100% 65%;
-    --warning-foreground: 0 0% 10%;
-    
-    --half-day: 36 100% 65%;
+    --booked: 30 100% 60%;
+    --booked-foreground: 0 0% 10%;
   }
 }
 

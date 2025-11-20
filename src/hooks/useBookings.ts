@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 
-export type BookingStatus = 'available' | 'full-day' | 'half-day';
+export type BookingStatus = 'available' | 'booked';
 
 export interface Booking {
   id: string;
