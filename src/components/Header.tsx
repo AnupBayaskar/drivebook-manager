@@ -20,8 +20,8 @@ export const Header = ({ vehicle, onVehicleChange, theme, onThemeToggle }: Heade
     <header className="sticky top-0 z-50 w-full border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 items-center justify-between px-4">
         <div className="flex items-center gap-2">
-          <Car className="h-6 w-6 text-success" />
-          <h1 className="text-xl font-bold">FleetBook</h1>
+          <Car className="h-6 w-6 text-available" />
+          <h1 className="text-xl font-bold">महालक्ष्मी Tours Booking</h1>
         </div>
         
         <div className="flex items-center gap-3">

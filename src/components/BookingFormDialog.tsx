@@ -42,7 +42,7 @@ export const BookingFormDialog = ({
     returnDate: '',
     fromDate: selectedDate,
     toDate: selectedDate,
-    status: 'full-day' as BookingStatus,
+    status: 'booked' as BookingStatus,
   });
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -70,7 +70,7 @@ export const BookingFormDialog = ({
       returnDate: '',
       fromDate: selectedDate,
       toDate: selectedDate,
-      status: 'full-day',
+      status: 'booked',
     });
     
     toast.success('Booking created successfully!');
@@ -172,26 +172,30 @@ export const BookingFormDialog = ({
           </div>
 
           <div className="space-y-2">
-            <Label htmlFor="status">Booking Type</Label>
-            <Select
-              value={formData.status}
-              onValueChange={(value: BookingStatus) => setFormData({ ...formData, status: value })}
-            >
-              <SelectTrigger id="status">
-                <SelectValue />
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="full-day">Full Day</SelectItem>
-                <SelectItem value="half-day">Half Day (Till 11 AM)</SelectItem>
-              </SelectContent>
-            </Select>
+            <Label htmlFor="fromDate">Trip Start Date</Label>
+            <Input
+              id="fromDate"
+              type="date"
+              value={formData.fromDate}
+              onChange={(e) => setFormData({ ...formData, fromDate: e.target.value })}
+            />
+          </div>
+
+          <div className="space-y-2">
+            <Label htmlFor="toDate">Trip End Date</Label>
+            <Input
+              id="toDate"
+              type="date"
+              value={formData.toDate}
+              onChange={(e) => setFormData({ ...formData, toDate: e.target.value })}
+            />
           </div>
 
           <div className="flex gap-2 pt-4">
             <Button type="button" variant="outline" onClick={() => onOpenChange(false)} className="flex-1">
               Cancel
             </Button>
-            <Button type="submit" className="flex-1 bg-success hover:bg-success/90">
+            <Button type="submit" className="flex-1 bg-available hover:bg-available/90">
               Create Booking
             </Button>
           </div>
